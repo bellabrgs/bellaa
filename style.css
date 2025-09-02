@@ -1,0 +1,33 @@
+/* Estilo geral */
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+}
+
+/* Caixa com margin e padding */
+.caixa {
+background-color: lightblue;
+margin: 30px; /* espaço fora da caixa */
+padding: 50px; /* espaço dentro da caixa */
+border: 2px solid navy;
+}
+
+/* Container flex */
+.container {
+display: flex; /* ativa o flexbox */
+justify-content: center; /* centraliza os itens */
+margin: 60px;
+background-color: lightgray;
+padding: 70px;
+border-radius: 8px;
+}
+
+/* Itens dentro do flex */
+.item {
+background-color: salmon;
+color: white;
+font-size: 10px;
+margin: 10px;
+padding: 25px;
+border-radius: 5px;
+}
